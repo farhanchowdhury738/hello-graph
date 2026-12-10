@@ -24,7 +24,7 @@ $letters = @(
 )
 
 $start = Get-Date "2026-01-04"
-$commits = 10
+$commits = 50
 
 for ($i=0; $i -lt $letters.Count; $i++) {
     $rows = $letters[$i].Split(",")
