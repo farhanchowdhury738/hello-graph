@@ -1,8 +1,16 @@
 # GitHub Contribution Graph Art
 
+## Step 1: Create GitHub Repository
+
+Create an empty GitHub repository named `hello-graph` 
+
+
 ## Step 1: Open CMD And Type
 ```cmd
 powershell
+```
+```powershell
+git clone https://github.com/YOUR_USERNAME/hello-graph.git
 ```
 
 ## Step 2: Generate Your Name
@@ -10,10 +18,6 @@ powershell
 Copy and run the following code:
 
 ```powershell
-mkdir farhan-graph
-cd farhan-graph
-git init -b main
-
 $letters = @(
 "11111,10000,10000,11110,10000,10000,10000",
 "01110,10001,10001,11111,10001,10001,10001",
@@ -41,7 +45,9 @@ for ($i=0; $i -lt $letters.Count; $i++) {
         }
     }
 }
+```
 
+```powershell
 Remove-Item Env:GIT_AUTHOR_DATE
 Remove-Item Env:GIT_COMMITTER_DATE
 ```
@@ -54,10 +60,6 @@ Modify the following values as needed:
 - `$commits` — Adjust the contribution color intensity.
 - `YOUR_USERNAME` — Replace with your GitHub username.
 
-
-## Step 3: Push to GitHub
-
-Create an empty GitHub repository named `hello-graph` **without initializing a README file**, then run the following commands:
 
 ```powershell
 git remote add origin https://github.com/YOUR_USERNAME/hello-graph.git
